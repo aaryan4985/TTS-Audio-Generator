@@ -1,0 +1,94 @@
+# Default TTS configuration
+default:
+  language: "en"
+  use_phonemes: false
+  sample_rate: 22050
+  device: "auto"  # auto, cuda, cpu
+
+# Language-specific configurations
+languages:
+  en:
+    models:
+      tacotron2: "tacotron2_en"
+      vocoder: "hifigan_en"
+    sample_rate: 22050
+    
+  hi:
+    models:
+      tacotron2: "tacotron2_hi"
+      vocoder: "hifigan_hi"
+    sample_rate: 22050
+    
+  ta:
+    models:
+      tacotron2: "tacotron2_ta"
+      vocoder: "hifigan_ta"
+    sample_rate: 22050
+    
+  bn:
+    models:
+      tacotron2: "tacotron2_bn"
+      vocoder: "hifigan_bn"
+    sample_rate: 22050
+
+# Voice presets
+voices:
+  male:
+    pitch: -0.2
+    speed: 1.0
+    tone: 0.0
+    volume: 1.0
+    
+  female:
+    pitch: 0.2
+    speed: 1.0
+    tone: 0.1
+    volume: 1.0
+    
+  child:
+    pitch: 0.5
+    speed: 1.1
+    tone: 0.2
+    volume: 0.9
+    
+  elderly:
+    pitch: -0.1
+    speed: 0.9
+    tone: -0.1
+    volume: 0.8
+
+# Audio processing settings
+audio:
+  normalize: true
+  fade_in_ms: 50
+  fade_out_ms: 100
+  trim_silence: true
+  silence_threshold: 0.01
+
+# Model download settings
+models:
+  cache_dir: "./models"
+  auto_download: true
+  urls:
+    tacotron2_en: "https://pytorch.hub.pytorch.org/models/tacotron2_en.pth"
+    hifigan_en: "https://pytorch.hub.pytorch.org/models/hifigan_en.pth"
+    # Placeholder URLs for other languages
+    tacotron2_hi: "https://example.com/tacotron2_hi.pth"
+    hifigan_hi: "https://example.com/hifigan_hi.pth"
+    tacotron2_ta: "https://example.com/tacotron2_ta.pth"
+    hifigan_ta: "https://example.com/hifigan_ta.pth"
+    tacotron2_bn: "https://example.com/tacotron2_bn.pth"
+    hifigan_bn: "https://example.com/hifigan_bn.pth"
+
+# API settings
+api:
+  host: "127.0.0.1"
+  port: 8000
+  max_text_length: 1000
+  enable_cors: true
+  
+# Logging configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: null  # Set to file path to enable file logging

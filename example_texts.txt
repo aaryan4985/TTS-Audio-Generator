@@ -1,0 +1,34 @@
+# Example texts for testing TTS in different languages
+
+# English examples
+Hello world, this is a test of the TTS system.
+The quick brown fox jumps over the lazy dog.
+Welcome to the advanced text-to-speech generator with multi-language support.
+Please speak clearly and at a moderate pace for best results.
+This system supports voice customization including pitch, speed, and tone adjustments.
+
+# Numbers and dates
+Today is January 1st, 2024.
+I have 42 apples and 15 oranges.
+The price is $199.99 for the premium package.
+Call me at 555-123-4567 for more information.
+
+# Technical terms
+The algorithm processes mel-spectrograms using neural networks.
+Machine learning models require extensive training data.
+Real-time audio synthesis with low latency is crucial.
+
+# Hindi examples (Devanagari script)
+नमस्ते, यह एक परीक्षण है।
+आज मौसम बहुत अच्छा है।
+हमारे पास एक उन्नत टेक्स्ट-टू-स्पीच सिस्टम है।
+
+# Tamil examples
+வணக்கம், இது ஒரு சோதனை.
+இன்று வானிலை மிகவும் நல்லது.
+எங்களிடம் ஒரு மேம்பட்ட டெக்ஸ்ட்-டு-ஸ்பீச் சிஸ்டம் உள்ளது.
+
+# Bengali examples
+হ্যালো, এটি একটি পরীক্ষা।
+আজ আবহাওয়া খুব ভালো।
+আমাদের একটি উন্নত টেক্সট-টু-স্পিচ সিস্টেম আছে।
