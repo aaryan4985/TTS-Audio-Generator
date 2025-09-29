@@ -1,5 +1,10 @@
 # TTS Audio Generator
 
+[![Quick CI Check](https://github.com/aaryan4985/TTS-Audio-Generator/workflows/Quick%20CI%20Check/badge.svg)](https://github.com/aaryan4985/TTS-Audio-Generator/actions/workflows/quick-ci.yml)
+[![TTS Audio Generator CI](https://github.com/aaryan4985/TTS-Audio-Generator/workflows/TTS%20Audio%20Generator%20CI/badge.svg)](https://github.com/aaryan4985/TTS-Audio-Generator/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
 A production-ready Text-to-Speech (TTS) system with multi-language support, voice customization, and both CLI and API interfaces.
 
 ## Features
