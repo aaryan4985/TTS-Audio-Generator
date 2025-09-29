@@ -40,7 +40,7 @@ python main.py speak --text "Hello world" --lang en --out en_hello.wav
 # Hindi (if you have Hindi text)
 python main.py speak --text "नमस्ते दुनिया" --lang hi --out hi_hello.wav
 
-# Tamil (if you have Tamil text)  
+# Tamil (if you have Tamil text)
 python main.py speak --text "வணக்கம் உலகம்" --lang ta --out ta_hello.wav
 
 # Bengali (if you have Bengali text)
@@ -110,7 +110,7 @@ python demo.py
 
 # This will showcase:
 # - Basic synthesis
-# - All voice presets  
+# - All voice presets
 # - Multi-language support
 # - Custom voice parameters
 # - Batch processing
@@ -132,32 +132,36 @@ python main.py info
 ### Common Issues:
 
 1. **Import errors**: Make sure all dependencies are installed
+
    ```bash
    pip install -r requirements.txt
    ```
 
 2. **Phonemizer issues**: Install system dependencies
+
    ```bash
    # Ubuntu/Debian
    sudo apt-get install espeak espeak-data libespeak1 libespeak-dev
-   
+
    # macOS
    brew install espeak
-   
+
    # Windows: Download from http://espeak.sourceforge.net/
    ```
 
 3. **CUDA issues**: For GPU acceleration
+
    ```bash
    # Check CUDA availability
    python -c "import torch; print(torch.cuda.is_available())"
    ```
 
 4. **Audio issues**: Install system audio libraries
+
    ```bash
    # Ubuntu/Debian
    sudo apt-get install libsndfile1
-   
+
    # macOS
    brew install libsndfile
    ```

@@ -1,10 +1,9 @@
 ---
 name: Feature Request
 about: Suggest an idea for this project
-title: '[FEATURE] '
-labels: 'enhancement'
-assignees: ''
-
+title: "[FEATURE] "
+labels: "enhancement"
+assignees: ""
 ---
 
 **Is your feature request related to a problem? Please describe.**
@@ -32,6 +31,7 @@ result = tts.new_feature(parameters...)
 If you have ideas about how this could be implemented, please share them here.
 
 **Priority**
+
 - [ ] Low - Nice to have
 - [ ] Medium - Would improve workflow
 - [ ] High - Blocking current work

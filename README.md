@@ -15,17 +15,27 @@ A production-ready Text-to-Speech (TTS) system with multi-language support, voic
 ## Installation
 
 1. Clone the repository:
+
 ```bash
 git clone https://github.com/your-username/TTS-Audio-Generator.git
 cd TTS-Audio-Generator
 ```
 
 2. Install dependencies:
+
 ```bash
+# Full installation (recommended)
 pip install -r requirements.txt
+
+# Development installation
+pip install -r requirements-dev.txt
+
+# Minimal installation (CI/testing)
+pip install -r requirements-ci.txt
 ```
 
 3. Install additional system dependencies:
+
 ```bash
 # For phonemizer (optional but recommended)
 # Ubuntu/Debian:
@@ -55,7 +65,7 @@ tts.speak("नमस्ते दुनिया!", lang="hi", voice="male", out
 
 # Custom voice parameters
 tts.speak(
-    "Custom voice test", 
+    "Custom voice test",
     voice="female",
     pitch=0.2,      # Higher pitch
     speed=1.2,      # Faster speech
@@ -134,21 +144,21 @@ curl "http://localhost:8000/info"
 
 ### Supported Languages
 
-| Code | Language | Script |
-|------|----------|--------|
-| `en` | English | Latin |
-| `hi` | Hindi | Devanagari |
-| `ta` | Tamil | Tamil |
-| `bn` | Bengali | Bengali |
+| Code | Language | Script     |
+| ---- | -------- | ---------- |
+| `en` | English  | Latin      |
+| `hi` | Hindi    | Devanagari |
+| `ta` | Tamil    | Tamil      |
+| `bn` | Bengali  | Bengali    |
 
 ### Voice Presets
 
-| Preset | Description | Default Parameters |
-|--------|-------------|-------------------|
-| `female` | Standard female voice | pitch: 0.2, speed: 1.0 |
-| `male` | Standard male voice | pitch: -0.2, speed: 1.0 |
-| `child` | Child-like voice | pitch: 0.5, speed: 1.1 |
-| `elderly` | Elderly voice | pitch: -0.1, speed: 0.9 |
+| Preset    | Description           | Default Parameters      |
+| --------- | --------------------- | ----------------------- |
+| `female`  | Standard female voice | pitch: 0.2, speed: 1.0  |
+| `male`    | Standard male voice   | pitch: -0.2, speed: 1.0 |
+| `child`   | Child-like voice      | pitch: 0.5, speed: 1.1  |
+| `elderly` | Elderly voice         | pitch: -0.1, speed: 0.9 |
 
 ### Voice Parameters
 
@@ -257,7 +267,7 @@ class TTSGenerator:
         device: Optional[str] = None,
         sample_rate: int = 22050
     )
-    
+
     def speak(
         self,
         text: str,
@@ -266,7 +276,7 @@ class TTSGenerator:
         out_file: Optional[str] = None,
         **voice_params
     ) -> Dict[str, Any]
-    
+
     def speak_batch(
         self,
         texts: List[str],
@@ -288,11 +298,13 @@ class TTSGenerator:
 ### Benchmarks
 
 On a typical CPU (Intel i7-8700K):
+
 - English synthesis: ~0.1-0.3x real-time factor
 - Model loading: ~2-5 seconds (first time)
 - Memory usage: ~1-2GB for loaded models
 
 On GPU (NVIDIA GTX 1080):
+
 - English synthesis: ~0.05-0.15x real-time factor
 - Significant speedup for batch processing
 
@@ -309,15 +321,18 @@ On GPU (NVIDIA GTX 1080):
 
 1. **Import Errors**: Ensure all dependencies are installed with `pip install -r requirements.txt`
 
-2. **Model Loading Issues**: 
+2. **Model Loading Issues**:
+
    - Check internet connection for model downloads
    - Verify sufficient disk space in `./models/` directory
 
 3. **Audio Issues**:
+
    - Install system audio libraries: `sudo apt-get install libsndfile1`
    - For Windows: Install Microsoft Visual C++ Redistributable
 
 4. **Phonemizer Issues**:
+
    - Install eSpeak: See installation section
    - Disable phonemes: `use_phonemes=False`
 

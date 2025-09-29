@@ -65,6 +65,7 @@ git commit -m "feat: add new voice customization feature"
 ```
 
 **Commit Message Format:**
+
 - `feat:` New feature
 - `fix:` Bug fix
 - `docs:` Documentation changes
@@ -80,6 +81,7 @@ git push origin feature/your-feature-name
 ```
 
 Then create a Pull Request on GitHub with:
+
 - Clear title and description
 - Reference any related issues
 - Include screenshots/examples if relevant
@@ -89,6 +91,7 @@ Then create a Pull Request on GitHub with:
 ### 🐛 Bug Reports
 
 When filing a bug report, please include:
+
 - Python version and OS
 - Steps to reproduce the issue
 - Expected vs actual behavior
@@ -98,6 +101,7 @@ When filing a bug report, please include:
 ### 💡 Feature Requests
 
 For feature requests, please provide:
+
 - Clear description of the feature
 - Use case and motivation
 - Proposed implementation (if any)
@@ -108,18 +112,21 @@ For feature requests, please provide:
 We welcome contributions in these areas:
 
 #### High Priority
+
 - New language support (models and preprocessing)
 - Performance optimizations
 - Better error handling and logging
 - Additional voice customization features
 
 #### Medium Priority
+
 - New audio formats support
 - Enhanced text preprocessing
 - API improvements
 - Documentation improvements
 
 #### Low Priority
+
 - Code style improvements
 - Additional tests
 - Refactoring for better maintainability
@@ -127,6 +134,7 @@ We welcome contributions in these areas:
 ### 📚 Documentation
 
 Help improve our documentation:
+
 - Fix typos and grammar
 - Add examples and tutorials
 - Improve API documentation
@@ -137,8 +145,9 @@ Help improve our documentation:
 ### Python Code Style
 
 We follow [PEP 8](https://pep8.org/) with these tools:
+
 - **Black** for code formatting
-- **isort** for import sorting  
+- **isort** for import sorting
 - **flake8** for linting
 
 ### Code Structure
@@ -158,18 +167,18 @@ CONSTANT_VALUE = "value"
 
 class ExampleClass:
     """Class docstring."""
-    
+
     def __init__(self, param: str):
         """Initialize with parameter."""
         self.param = param
-    
+
     def method_name(self, arg: int) -> str:
         """
         Method docstring.
-        
+
         Args:
             arg: Description of argument
-            
+
         Returns:
             Description of return value
         """
@@ -184,18 +193,18 @@ Use Google-style docstrings:
 def synthesize_speech(text: str, language: str = "en") -> Dict[str, Any]:
     """
     Synthesize speech from text.
-    
+
     Args:
         text: Input text to synthesize
         language: Language code (default: "en")
-        
+
     Returns:
         Dictionary containing audio data and metadata
-        
+
     Raises:
         ValueError: If language is not supported
         RuntimeError: If synthesis fails
-        
+
     Example:
         >>> result = synthesize_speech("Hello world", "en")
         >>> audio_data = result["audio"]
@@ -216,7 +225,7 @@ def test_voice_profile_creation():
     """Test that voice profiles are created correctly."""
     profile = VoiceProfile("female", pitch=0.2)
     config = profile.get_config()
-    
+
     assert config["pitch"] == 0.2
     assert "speed" in config
     assert "tone" in config
@@ -230,7 +239,7 @@ def test_invalid_language_raises_error():
 ### Test Categories
 
 1. **Unit Tests**: Test individual functions/classes
-2. **Integration Tests**: Test component interactions  
+2. **Integration Tests**: Test component interactions
 3. **End-to-End Tests**: Test complete workflows
 4. **Performance Tests**: Test speed and memory usage
 
@@ -239,6 +248,7 @@ def test_invalid_language_raises_error():
 To add support for a new language:
 
 1. **Update Configuration**:
+
    ```yaml
    # configs/config.yaml
    languages:
@@ -250,6 +260,7 @@ To add support for a new language:
    ```
 
 2. **Add Language Mapping**:
+
    ```python
    # tts/preprocessing.py
    SUPPORTED_LANGUAGES = {
@@ -259,6 +270,7 @@ To add support for a new language:
    ```
 
 3. **Add Character Support**:
+
    ```python
    # tts/preprocessing.py - TextTokenizer._build_character_mapping()
    if self.language == "new_lang":
@@ -268,6 +280,7 @@ To add support for a new language:
    ```
 
 4. **Train or Obtain Models**:
+
    - Train Tacotron2 model for the language
    - Train HiFi-GAN vocoder
    - Add model URLs to configuration
@@ -285,6 +298,7 @@ To add support for a new language:
 ### Version Numbering
 
 We use [Semantic Versioning](https://semver.org/):
+
 - **MAJOR**: Incompatible API changes
 - **MINOR**: New functionality (backward compatible)
 - **PATCH**: Bug fixes (backward compatible)
@@ -308,6 +322,7 @@ We use [Semantic Versioning](https://semver.org/):
 ## Recognition
 
 Contributors will be recognized in:
+
 - `README.md` contributors section
 - Release notes for significant contributions
 - `AUTHORS.md` file (for major contributors)

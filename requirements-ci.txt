@@ -1,0 +1,9 @@
+# Minimal requirements for CI testing
+torch>=1.9.0
+torchaudio>=0.9.0
+soundfile>=0.10.3
+numpy>=1.21.0
+click>=8.0.0
+pyyaml>=5.4.1
+pytest>=6.2.4
+flake8>=3.9.2

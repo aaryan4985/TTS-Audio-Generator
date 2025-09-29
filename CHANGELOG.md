@@ -8,12 +8,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+
 - Planned features for future releases
 
 ### Changed
+
 - Improvements to existing features
 
 ### Fixed
+
 - Bug fixes in development
 
 ## [1.0.0] - 2025-09-28
@@ -21,18 +24,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 #### Core Features
+
 - **Multi-Model TTS Architecture**
   - Tacotron2 integration for mel-spectrogram generation
   - HiFi-GAN vocoder for high-quality audio synthesis
   - Fallback mock models for development and testing
 
 #### Multi-Language Support
+
 - English (en) - Primary language with full model support
 - Hindi (hi) - Devanagari script support with Unicode handling
 - Tamil (ta) - Tamil script support with proper character mapping
 - Bengali (bn) - Bengali script support with text preprocessing
 
 #### Advanced Text Processing
+
 - **Text Normalization**
   - Number-to-words conversion (123 → "one hundred twenty-three")
   - Date formatting (01/01/2024 → "January first, twenty twenty-four")
@@ -43,6 +49,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Smart Text Cleaning** with punctuation preservation for prosody
 
 #### Voice Customization System
+
 - **Voice Presets**
   - Female voice (default): pitch +0.2, balanced tone
   - Male voice: pitch -0.2, deeper tone
@@ -56,6 +63,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Custom Voice Profiles** with JSON serialization support
 
 #### API Interfaces
+
 - **Python API**
   ```python
   from tts import TTSGenerator
@@ -74,6 +82,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - OpenAPI documentation at `/docs`
 
 #### Audio Processing Pipeline
+
 - **High-Quality Audio Generation**
   - 22.05 kHz sample rate (configurable)
   - WAV format output with 16-bit precision
@@ -85,6 +94,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Real-time audio streaming support
 
 #### Development & Production Features
+
 - **Comprehensive Error Handling** with detailed logging
 - **Performance Monitoring**
   - Real-time factor (RTF) calculation
@@ -101,6 +111,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Memory-efficient batch processing
 
 #### Testing & Quality Assurance
+
 - **Comprehensive Test Suite** (pytest)
   - Unit tests for all major components
   - Integration tests for complete workflows
@@ -113,6 +124,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Type hints with mypy support
 
 #### Documentation & Examples
+
 - **Complete Documentation**
   - Detailed README with usage examples
   - API reference documentation
@@ -125,6 +137,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - API usage examples
 
 #### Project Infrastructure
+
 - **Professional Project Structure**
   - Modular architecture with clear separation of concerns
   - Production-ready packaging (setup.py)
@@ -139,13 +152,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Technical Architecture
 
 #### Core Modules
+
 - `tts.models` - Neural network model wrappers and management
 - `tts.preprocessing` - Text normalization and tokenization
-- `tts.pipeline` - End-to-end synthesis orchestration  
+- `tts.pipeline` - End-to-end synthesis orchestration
 - `tts.generator` - High-level API interface
 - `tts.utils` - Utility functions and helpers
 
 #### Dependencies
+
 - **Core ML**: PyTorch, torchaudio, transformers
 - **Audio**: soundfile, librosa, scipy
 - **Text Processing**: nltk, phonemizer, num2words, unidecode
@@ -156,11 +171,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Performance Benchmarks
 
 #### Synthesis Speed (CPU - Intel i7-8700K)
+
 - English: ~0.1-0.3x real-time factor
 - Model loading: 2-5 seconds (first time only)
 - Memory usage: 1-2GB for loaded models
 
 #### Synthesis Speed (GPU - NVIDIA GTX 1080)
+
 - English: ~0.05-0.15x real-time factor
 - Significant speedup for batch processing
 - Reduced memory pressure with GPU acceleration
@@ -190,19 +207,25 @@ This is the initial release, so no migration is needed.
 ### [Version] - YYYY-MM-DD
 
 #### Added
+
 - New features
 
-#### Changed  
+#### Changed
+
 - Changes in existing functionality
 
 #### Deprecated
+
 - Soon-to-be removed features
 
 #### Removed
+
 - Now removed features
 
 #### Fixed
+
 - Any bug fixes
 
 #### Security
+
 - Vulnerabilities and security improvements
